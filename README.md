@@ -14,14 +14,12 @@ Juan David Corrales - CH472
 https://partyrock.aws/u/SamuelV4025/LY1-4heIWoMj/Gestor-de-Vida%3A-Planner-Habitos-y-Horario
 
 ## Problema
-<!-- Expliquen qué pasa, a quién le pasa y qué le ayudaría a resolverlo. -->
 
-Enfocado en estudiantes universitarios, para organizar sus agendas semanales
+La desorganización del tiempo, hábitos y actividades académicas por falta de una gestión centralizada.
+
 
 ## Cómo funciona
-<!-- Cuenten qué ingresa la persona, qué hace la IA y qué resultado recibe. -->
-La persona ingresa la fecha actual y la agenda actual de como funciona, ella lo organiza.
-<!-- LLENAR -->
+El usuario ingresa fecha y sus acciones actuales de la semana, horario y hábitos diarios que quiere cumplir. Luego, ingresa en lenguaje natural los cambios y actualizaciones que necesita/desea en su agente. También puede solicitar resúmenes y análisis de la agenda que tiene por delante. El agente de IA efectuará esos cambios y dará un resumen final de la información solicitada, los cambios hechos y los posibles problemas encontrados.
 
 ## Prompts
 
@@ -49,10 +47,11 @@ O solo es posible sacarlo en texto plano?
 
 
 
-<!-- LLENAR -->
-
 ## Cómo probarla
-<!-- Escriban los pasos, incluyan una entrada que se pueda copiar y describan qué debería salir. -->
+
+El usuario ingresa fecha y sus acciones actuales de la semana, horario y hábitos diarios que quiere cumplir. Luego, ingresa en lenguaje natural los cambios y actualizaciones que necesita/desea en su agente. También puede solicitar resúmenes y análisis de la agenda que tiene por delante. El agente de IA efectuará esos cambios y dará un resumen final de la información solicitada, los cambios hechos y los posibles problemas encontrados.
+
+
 === FECHA DE HOY ===
 2026-12-04
 
