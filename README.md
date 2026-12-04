@@ -24,6 +24,7 @@ Enfocado en estudiantes universitarios, para organizar sus agendas semanales
 
 ## Cómo funciona
 <!-- Cuenten qué ingresa la persona, qué hace la IA y qué resultado recibe. -->
+La persona ingresa la fecha actual y la agenda actual de como funciona, ella lo organiza.
 <!-- LLENAR -->
 
 ## Prompts
