@@ -18,6 +18,8 @@ https://partyrock.aws/u/SamuelV4025/LY1-4heIWoMj/Gestor-de-Vida%3A-Planner-Habit
 
 ## Problema
 <!-- Expliquen qué pasa, a quién le pasa y qué le ayudaría a resolverlo. -->
+
+Enfocado en estudiantes universitarios, para organizar sus agendas semanales
 <!-- LLENAR -->
 
 ## Cómo funciona
@@ -59,10 +61,12 @@ O solo es posible sacarlo en texto plano?
 
 ## Capturas
 <!-- Suban las imágenes a capturas/ y enlácenlas desde aquí con rutas relativas, por ejemplo ![App en ejecución](capturas/demo.png). Usen datos de prueba. -->
+<img width="881" height="624" alt="image" src="https://github.com/user-attachments/assets/bfff9b2d-4ed8-4035-baeb-cc71ad261dc1" />
 
 <!-- LLENAR -->
 
 ## Siguiente paso
 <!-- Escriban una mejora concreta que harían después del evento. -->
+Implementar en vida real, con aws, para cargar toda la información
 
 <!-- LLENAR -->
