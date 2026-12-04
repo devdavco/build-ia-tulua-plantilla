@@ -7,10 +7,10 @@
 <!-- LLENAR -->
 
 ## Integrantes
-Katherine Palacio \n
-Samuel Alejandro Rincón \n
-Samuel David Velasco Mena \n
-Juan David Corrales \n
+Katherine Palacio <br>
+Samuel Alejandro Rincón <br>
+Samuel David Velasco Mena <br>
+Juan David Corrales <br>
 <!-- Una persona por línea: nombre — código del pasaporte del evento. Máximo cuatro personas. -->
 <!-- LLENAR -->
 
