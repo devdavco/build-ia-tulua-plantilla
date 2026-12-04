@@ -1,6 +1,5 @@
 # Ficha del Build con IA
 
-<!-- Editen esta ficha en GitHub. Conserven los títulos y su orden. En cada sección reemplacen el marcador por su respuesta. -->
 
 ## Equipo
 Life OS
@@ -12,15 +11,12 @@ Samuel David Velasco Mena - CH732
 Juan David Corrales - CH472
 
 ## App en PartyRock
-<!-- Peguen la URL pública que copiaron al compartir la app. -->
 https://partyrock.aws/u/SamuelV4025/LY1-4heIWoMj/Gestor-de-Vida%3A-Planner-Habitos-y-Horario
-<!-- LLENAR -->
 
 ## Problema
 <!-- Expliquen qué pasa, a quién le pasa y qué le ayudaría a resolverlo. -->
 
 Enfocado en estudiantes universitarios, para organizar sus agendas semanales
-<!-- LLENAR -->
 
 ## Cómo funciona
 <!-- Cuenten qué ingresa la persona, qué hace la IA y qué resultado recibe. -->
@@ -57,7 +53,39 @@ O solo es posible sacarlo en texto plano?
 
 ## Cómo probarla
 <!-- Escriban los pasos, incluyan una entrada que se pueda copiar y describan qué debería salir. -->
+=== FECHA DE HOY ===
+2026-12-04
 
+=== PLANNER BASE ===
+Lunes: Preparar exposición de Green IT
+Martes: Nada
+Miercoles: Nada
+Jueves: Revisar documentación de Big Data con Juan Camilo y Juan Manuel
+Viernes: Nada
+Sabado: Nada
+Domingo: Nada
+
+=== HÁBITOS BASE ===
+Dormir 8 horas
+Nadar en piscina
+Lección diaria Duolingo
+Leer 20 páginas
+
+=== SCHEDULE BASE ===
+Lunes: Gimnasio 16:00-18:00
+Martes: Clase MD 7:00-9:00
+Miercoles: Clase Cálculo 14:00-16:00, Gimnasio 16:00-18:00
+Jueves: Clase MD 7:00-9:00, Clase Cálculo 14:00-16:00
+Viernes: Clase Cálculo 14:00-16:00
+Sabado: Gimnasio 16:00-18:00
+Domingo:
+
+=== INSTRUCCIONES ===
+Agrega la tarea de avanzar en el diseño visual de BioQuest mañana.
+Marca completados Nadar en piscina y Dormir 8 horas, y elimina el hábito Leer 20 páginas.
+Agéndame sesión de estudio de POO el miércoles de 15:00 a 17:00.
+Programa repaso de redes y subnetting el próximo jueves a las 10:00.
+Mueve la tarea de preparar exposición de Green IT del lunes al martes.
 <!-- LLENAR -->
 
 ## Capturas
